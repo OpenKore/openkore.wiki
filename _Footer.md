@@ -1,1 +1,0 @@
-This github wiki is not currently used. Please refer to http://openkore.com instead
